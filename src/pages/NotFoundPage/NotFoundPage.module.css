@@ -1,0 +1,15 @@
+.page {
+  text-align: center;
+  padding: 60px 0;
+}
+
+.back {
+  display: inline-block;
+  margin-top: 16px;
+  color: #4a90d9;
+  text-decoration: none;
+}
+
+.back:hover {
+  text-decoration: underline;
+}

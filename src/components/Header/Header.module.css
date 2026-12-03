@@ -4,7 +4,33 @@
   padding: 16px 24px;
 }
 
+.top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
 .logo {
   margin: 0;
   font-size: 1.4rem;
+}
+
+.link {
+  color: #fff;
+  text-decoration: none;
+  padding: 6px 12px;
+  border-radius: 6px;
+}
+
+.link:hover {
+  background: #444;
+}
+
+.active {
+  color: #fff;
+  background: #4a90d9;
+  padding: 6px 12px;
+  border-radius: 6px;
 }

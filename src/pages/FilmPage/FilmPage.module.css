@@ -1,0 +1,71 @@
+.page {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+}
+
+.back {
+  display: inline-block;
+  margin-bottom: 16px;
+  color: #4a90d9;
+  text-decoration: none;
+}
+
+.back:hover {
+  text-decoration: underline;
+}
+
+.top {
+  display: flex;
+  gap: 24px;
+  flex-wrap: wrap;
+  margin-bottom: 20px;
+}
+
+.banner {
+  flex: 1;
+  min-width: 280px;
+  max-width: 560px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.poster {
+  width: 160px;
+  border-radius: 8px;
+  object-fit: cover;
+}
+
+.title {
+  margin: 8px 0 0;
+  font-size: 1.6rem;
+}
+
+.original {
+  margin: 0;
+  color: #666;
+  font-style: italic;
+}
+
+.meta {
+  margin: 0;
+  color: #444;
+}
+
+.rating {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.1rem;
+}
+
+.description {
+  margin: 0;
+  line-height: 1.6;
+}

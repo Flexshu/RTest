@@ -5,16 +5,27 @@
   overflow: hidden;
 }
 
+.media {
+  display: block;
+}
+
+.title {
+  display: block;
+  margin: 12px 12px 4px;
+  font-size: 1rem;
+  color: #222;
+  text-decoration: none;
+}
+
+.title:hover {
+  color: #4a90d9;
+}
+
 .poster {
   width: 100%;
   aspect-ratio: 2 / 3;
   object-fit: cover;
   display: block;
-}
-
-.title {
-  margin: 12px 12px 4px;
-  font-size: 1rem;
 }
 
 .meta {
