@@ -1,7 +1,9 @@
 import Header from './components/Header/Header.jsx'
 import Footer from './components/Footer/Footer.jsx'
+import FilmCard from './components/FilmCard/FilmCard.jsx'
 import { useFetch } from './hooks/useFetch.js'
 import { FILMS_URL } from './api/endpoints.js'
+import styles from './App.module.css'
 
 function FilmsCatalog() {
   const { data, isLoading, error } = useFetch(FILMS_URL)
@@ -14,12 +16,19 @@ function FilmsCatalog() {
     return <p>⚠️ Не вдалося завантажити фільми: {error}</p>
   }
 
+  const films = data
+
   return (
-    <ul>
-      {data.map((film) => (
-        <li key={film.id}>{film.title}</li>
-      ))}
-    </ul>
+    <>
+      <p className={styles.count}>
+        Знайдено: {films.length} з {films.length}
+      </p>
+      <div className={styles.grid}>
+        {films.map((film) => (
+          <FilmCard key={film.id} film={film} />
+        ))}
+      </div>
+    </>
   )
 }
 
