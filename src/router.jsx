@@ -5,6 +5,7 @@ import NotFoundPage from './pages/NotFoundPage/NotFoundPage.jsx'
 import FilmPage from './pages/FilmPage/FilmPage.jsx'
 import WatchlistPage from './pages/WatchlistPage/WatchlistPage.jsx'
 import LoginPage from './pages/LoginPage/LoginPage.jsx'
+import ProtectedRoute from './components/ProtectedRoute/ProtectedRoute.jsx'
 
 export const router = createBrowserRouter([
   {
@@ -12,7 +13,10 @@ export const router = createBrowserRouter([
     children: [
       { index: true, element: <HomePage /> },
       { path: 'film/:id', element: <FilmPage /> },
-      { path: 'watchlist', element: <WatchlistPage /> },
+      {
+        element: <ProtectedRoute />,
+        children: [{ path: 'watchlist', element: <WatchlistPage /> }]
+      },
       { path: 'login', element: <LoginPage /> },
       { path: '*', element: <NotFoundPage /> }
     ]
