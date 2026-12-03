@@ -2,6 +2,7 @@ import { Link, useParams } from 'react-router'
 import { useFetch } from '../../hooks/useFetch.js'
 import { getFilmUrl } from '../../api/endpoints.js'
 import { formatDuration } from '../../utils/formatDuration.js'
+import WatchButton from '../../components/WatchButton/WatchButton.jsx'
 import styles from './FilmPage.module.css'
 
 export default function FilmPage() {
@@ -54,6 +55,9 @@ export default function FilmPage() {
             Рік: {film.release_date} · {formatDuration(film.running_time)}
           </p>
           <p className={styles.rating}>🍅 {film.rt_score}%</p>
+          <div className={styles.button}>
+            <WatchButton film={film} />
+          </div>
         </div>
       </div>
       <p className={styles.description}>{film.description}</p>

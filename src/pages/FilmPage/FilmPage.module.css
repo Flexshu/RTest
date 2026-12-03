@@ -69,3 +69,8 @@
   margin: 0;
   line-height: 1.6;
 }
+
+.button {
+  max-width: 240px;
+  margin-top: 8px;
+}

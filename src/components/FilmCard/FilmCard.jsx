@@ -1,4 +1,5 @@
 import { Link } from 'react-router'
+import WatchButton from '../WatchButton/WatchButton.jsx'
 import styles from './FilmCard.module.css'
 
 export default function FilmCard({ film }) {
@@ -16,6 +17,7 @@ export default function FilmCard({ film }) {
       </Link>
       <p className={styles.meta}>{film.release_date} · {film.director}</p>
       <p className={styles.rating}>🍅 {film.rt_score}%</p>
+      <WatchButton film={film} />
     </article>
   )
 }
